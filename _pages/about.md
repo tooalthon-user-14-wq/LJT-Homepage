@@ -9,7 +9,7 @@ redirect_from:
 
 # Junteng Liu
 
-First-year PhD candidate at the [HKUST NLP Group](https://hkust.edu.hk/) at the Hong Kong University of Science and Technology. Research focuses on natural language processing and machine learning. PhD supervisor: Professor Junxian He.
+First-year PhD candidate at HKUST NLP Group at the Hong Kong University of Science and Technology. Research focuses on natural language processing and machine learning. PhD supervisor: Professor Junxian He.
 
 ## Academic Background
 
